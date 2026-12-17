@@ -8,6 +8,10 @@ venue: 'Proceedings of the ACM AI Leadership Summit'
 paperurl: 'https://doi.org/10.1145/3806096.3844874'
 authors: '**Yanjie Tong**, Peng Chen'
 summary: 'A research blueprint for world models that learn physical dynamics and predict the effects of interventions.'
+figures:
+  - image: /assets/pde-native-world-models-architecture.png
+    source: https://mfem.org/pdf/workshop26/Poster_Tong.pdf
+    caption: 'Operator-JEPA architecture for PDE-native world models, from physical observations and latent prediction to physics checks and downstream queries. Figure 1 from the authors’ MFEM workshop poster.'
 ---
 *Authors:* {{ page.authors | markdownify | remove: '<p>' | remove: '</p>' }}
 
