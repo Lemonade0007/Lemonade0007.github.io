@@ -86,6 +86,7 @@ a:focus-visible, button:focus-visible {
 .publication-card__cover img { width: 100%; height: auto; max-height: 230px; object-fit: contain; }
 .publication-card__cover:hover img { box-shadow: none !important; }
 .publication-card__body { min-width: 0; padding: 1.3rem; }
+.publication-card--no-cover .publication-card__body { grid-column: 1 / -1; }
 .publication-card__meta { display: flex; align-items: flex-start; justify-content: space-between; gap: .7rem; margin: 0 0 .7rem !important; font-size: .75rem !important; line-height: 1.5; color: var(--muted); }
 .publication-card__meta span { color: #07595c; font-weight: 650; }
 .publication-card__meta time { flex-shrink: 0; font-variant-numeric: tabular-nums; }

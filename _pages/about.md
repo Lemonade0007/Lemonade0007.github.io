@@ -17,7 +17,7 @@ redirect_from:
     <a class="action-link" href="mailto:{{ site.author.email }}">Get in touch <span aria-hidden="true">↗</span></a>
   </div>
   <div class="research-topics" aria-label="Research interests">
-    <span>Reduced-order modeling</span><span>Latent dynamics</span><span>Scientific machine learning</span>
+    <span>Reduced-order modeling</span><span>Latent dynamics</span><span>Scientific machine learning</span><span>Scientific world models</span>
   </div>
 </section>
 

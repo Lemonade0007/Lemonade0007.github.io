@@ -1,6 +1,6 @@
 {% assign paper = include.paper %}
 {% assign cover = paper.figures | first %}
-<article class="publication-card">
+<article class="publication-card{% unless cover %} publication-card--no-cover{% endunless %}">
   {% if cover %}
     <a class="publication-card__cover" href="{{ paper.url | relative_url }}" aria-label="Read about {{ paper.title | escape }}">
       <img src="{{ cover.image | relative_url }}" alt="{{ cover.caption | escape }}" loading="lazy">
