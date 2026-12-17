@@ -16,6 +16,7 @@
       <a href="{{ paper.paperurl }}">Paper <span aria-hidden="true">↗</span></a>
       {% if paper.codeurl %}<a href="{{ paper.codeurl }}">Code <span aria-hidden="true">↗</span></a>{% endif %}
       {% if cover %}<a href="{{ cover.source | relative_url }}">Figure <span aria-hidden="true">↗</span></a>{% endif %}
+      {% if paper.posterurl %}<a href="{{ paper.posterurl }}">Poster <span aria-hidden="true">↗</span></a>{% endif %}
     </div>
   </div>
 </article>

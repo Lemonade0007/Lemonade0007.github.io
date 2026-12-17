@@ -1,5 +1,8 @@
 <div class="publication-resources" aria-label="Paper resources">
   <a class="action-link action-link--primary" href="{{ include.paper.paperurl }}">Read paper <span aria-hidden="true">↗</span></a>
+  {% if include.paper.posterurl %}
+    <a class="action-link" href="{{ include.paper.posterurl }}">View poster <span aria-hidden="true">↗</span></a>
+  {% endif %}
   {% if include.paper.codeurl %}
     <a class="action-link" href="{{ include.paper.codeurl }}">View code <span aria-hidden="true">↗</span></a>
   {% endif %}
